@@ -189,25 +189,31 @@ Automated testing project using **Playwright + JavaScript**.
 * HTML test reports
 
 🔗 **Repository:**
-`https://github.com/bdhrubo15/YOUR_PLAYWRIGHT_REPOSITORY`
+`https://github.com/bdhrubo15/Automation-by-Playwright-for-ToDo-App1`
 
 ---
 
-### 🌐 Selenium WebDriver Automation
+### 🌐 API Testing 
 
-Browser automation project using **Selenium WebDriver + JavaScript**.
+The goal of this project is to test **REST APIs** and verify that they behave correctly under different conditions.
 
-**Practiced:**
+## 🧪 Testing Areas
 
-* Browser automation
-* Element locators
-* User interactions
-* Assertions
-* Test execution
-* WebDriver configuration
+- ✅ API Functional Testing
+- ✅ Positive Testing
+- ❌ Negative Testing
+- 🔢 Status Code Validation
+- 📦 Response Body Validation
+- 🧾 Response Header Validation
+- ⏱️ Response Time Validation
+- 🔐 Authentication Testing
+- 🔗 Request Chaining
+- 🧪 Postman Test Scripts
+- 🌍 Environment & Variables
+- 📊 Collection Testing & Reporting
 
 🔗 **Repository:**
-`https://github.com/bdhrubo15/YOUR_SELENIUM_REPOSITORY`
+`https://github.com/bdhrubo15/API-Testing---Books-ecommerce`
 
 ---
 
@@ -249,6 +255,10 @@ My final-year project combining **Machine Learning, Image Processing, HCI and Mo
 * DenseNet121
 * Swin Transformer
 
+🔗 **Repository:**
+`https://github.com/bdhrubo15/final-year-project-SkinSense`
+
+
 ---
 
 ## 📚 Currently Learning
@@ -260,28 +270,6 @@ My final-year project combining **Machine Learning, Image Processing, HCI and Mo
 🔌 API Testing   •  
 ⚙️ CI/CD   •  
 🤖 Test Automation
-
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=bdhrubo15&show_icons=true&hide_border=true&theme=tokyonight" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bdhrubo15&layout=compact&hide_border=true&theme=tokyonight" height="170"/>
-
-</p>
-
----
-
-## 📈 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=bdhrubo15&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </p>
 
