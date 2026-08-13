@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="YOUR_GITHUB_BANNER_URL" alt="Badruddoza Dhrubo - SQA Engineer & UI/UX Designer" width="100%">
+<p align="center">
+  <img src="./profile-banner.png" alt="Badruddoza Dhrubo - SQA Engineer & UI/UX Designer" width="100%">
+</p>
 
 <h1>Hi 👋, I'm Badruddoza Dhrubo</h1>
 
