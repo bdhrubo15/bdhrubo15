@@ -1,246 +1,320 @@
-::: {align="center"}
-`<img src="assets/profile-banner.png" alt="Badruddoza Dhrubo - SQA Engineer & UI/UX Designer" width="100%">`{=html}
+<div align="center">
 
-# 👋 Hi, I'm Badruddoza Dhrubo
+<img src="YOUR_GITHUB_BANNER_URL" alt="Badruddoza Dhrubo - SQA Engineer & UI/UX Designer" width="100%">
 
-### SQA Engineer \| UI/UX Designer \| CSE Graduate
+<h1>Hi 👋, I'm Badruddoza Dhrubo</h1>
 
-I build and test digital products with a focus on **quality, usability,
-and user experience**.
+<h3>🧪 Software QA Engineer | 🎨 UI/UX Designer | 🧑‍💻 CSE Graduate</h3>
 
-My background in UI/UX design helps me look at software from both
-sides:\
-**Does it work correctly?** and **Does it work well for the user?**
-:::
+<p>
+I test software, find bugs, automate workflows, and design better user experiences.
+</p>
 
-------------------------------------------------------------------------
+</div>
 
-## 🧪 About Me
+<p align="left">
+<img src="https://komarev.com/ghpvc/?username=bdhrubo15&label=Profile%20Views&color=8A2BE2&style=flat" alt="bdhrubo15" />
+</p>
 
--   🎓 Computer Science & Engineering graduate
--   🧪 Focused on **Software Quality Assurance & Test Automation**
--   🎨 Experienced **UI/UX Designer**
--   🔍 Interested in Manual Testing, Automation Testing and API Testing
--   🤖 Currently working with **Playwright and Selenium**
--   💡 Strong interest in building reliable, functional and
-    user-friendly products
--   🚀 Currently building practical QA projects for my portfolio
+---
 
-------------------------------------------------------------------------
+## 👨‍💻 About Me
 
-## 🛠️ QA & Testing
+* 🧪 Focused on **Software Quality Assurance & Test Automation**
+* 🔍 Experienced in **Manual Testing, Functional Testing & UI Testing**
+* 🤖 Currently working with **Playwright & Selenium**
+* 🔌 Practicing **API Testing with Postman**
+* 🐞 Interested in **Bug Reporting, Regression, Smoke & Sanity Testing**
+* 🎨 Experienced in **UI/UX & Product Design**
+* 💡 I combine **QA thinking with user-centered design**
+* 🎓 Computer Science & Engineering graduate
+* 🚀 Building practical QA projects and automation workflows
 
-### Manual Testing
+---
 
--   Test Case Design
--   Test Scenarios
--   Functional Testing
--   Regression Testing
--   Smoke Testing
--   Sanity Testing
--   Integration Testing
--   System Testing
--   UI Testing
--   Usability Testing
--   Exploratory Testing
--   Black Box Testing
--   White Box Testing
--   Bug Reporting
--   Requirement Analysis
+## 🧪 QA & Testing Skills
 
-### Automation
+<p align="left">
 
--   Playwright
--   Selenium WebDriver
--   JavaScript
--   Assertions
--   Test Hooks
--   Test Tags
--   Screenshots & Videos
--   Trace Analysis
--   HTML Reports
--   Cross-browser Testing
+<img src="https://img.shields.io/badge/Manual%20Testing-6A1B9A?style=for-the-badge" alt="Manual Testing">
 
-### API & QA Tools
+<img src="https://img.shields.io/badge/Test%20Case%20Design-7B1FA2?style=for-the-badge" alt="Test Case Design">
 
--   Postman
--   Jira
--   Git & GitHub
--   Chrome DevTools
+<img src="https://img.shields.io/badge/Bug%20Reporting-8E24AA?style=for-the-badge" alt="Bug Reporting">
 
-------------------------------------------------------------------------
+<img src="https://img.shields.io/badge/Regression%20Testing-9C27B0?style=for-the-badge" alt="Regression Testing">
+
+<img src="https://img.shields.io/badge/Smoke%20Testing-AB47BC?style=for-the-badge" alt="Smoke Testing">
+
+<img src="https://img.shields.io/badge/Sanity%20Testing-BA68C8?style=for-the-badge" alt="Sanity Testing">
+
+<img src="https://img.shields.io/badge/Functional%20Testing-CE93D8?style=for-the-badge" alt="Functional Testing">
+
+<img src="https://img.shields.io/badge/API%20Testing-7E57C2?style=for-the-badge" alt="API Testing">
+
+</p>
+
+---
+
+## 🤖 Test Automation
+
+<p align="left">
+
+<a href="https://playwright.dev/" target="_blank">
+<img src="https://playwright.dev/img/playwright-logo.svg" alt="Playwright" width="50" height="50"/>
+</a>
+
+<a href="https://www.selenium.dev/" target="_blank">
+<img src="https://raw.githubusercontent.com/detain/svg-logos/master/svg/selenium-logo.svg" alt="Selenium" width="50" height="50"/>
+</a>
+
+<a href="https://www.postman.com/" target="_blank">
+<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="50" height="50"/>
+</a>
+
+<a href="https://www.atlassian.com/software/jira" target="_blank">
+<img src="https://cdn.worldvectorlogo.com/logos/jira-1.svg" alt="Jira" width="50" height="50"/>
+</a>
+
+</p>
+
+### Automation Experience
+
+* 🎭 **Playwright**
+* 🌐 **Selenium WebDriver**
+* 🟨 **JavaScript**
+* 🧪 Automated UI Testing
+* 📸 Screenshots & Video Recording
+* 🔎 Trace Analysis
+* 🏷️ Test Tags
+* 📊 HTML Reports
+* 🌍 Cross-browser Testing
+
+---
 
 ## 🎨 UI/UX Design
 
--   User Research
--   User Flows
--   Information Architecture
--   Wireframing
--   Prototyping
--   Usability Testing
--   Design Systems
--   Responsive Design
--   Mobile App Design
--   Dashboard & SaaS Design
+<p align="left">
 
-### Design Tools
+<a href="https://www.figma.com/" target="_blank">
+<img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="50" height="50"/>
+</a>
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">`{=html}
-`<img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white">`{=html}
-`<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white">`{=html}
-`<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white">`{=html}
-```{=html}
+<a href="https://www.adobe.com/products/xd.html" target="_blank">
+<img src="https://cdn.worldvectorlogo.com/logos/adobe-xd-1.svg" alt="Adobe XD" width="50" height="50"/>
+</a>
+
+<a href="https://www.adobe.com/products/photoshop.html" target="_blank">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" alt="Photoshop" width="50" height="50"/>
+</a>
+
+<a href="https://www.adobe.com/products/illustrator.html" target="_blank">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/illustrator/illustrator-line.svg" alt="Illustrator" width="50" height="50"/>
+</a>
+
 </p>
-```
 
-------------------------------------------------------------------------
+### Design Skills
 
-## 💻 Development
+* User Research
+* User Flow
+* Information Architecture
+* Wireframing
+* Prototyping
+* Usability Testing
+* Design Systems
+* Responsive UI
+* Mobile App Design
+* SaaS & Dashboard Design
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">`{=html}
-`<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">`{=html}
-`<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">`{=html}
-`<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">`{=html}
-`<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">`{=html}
-`<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">`{=html}
-```{=html}
+---
+
+## 💻 Languages & Technologies
+
+<p align="left">
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+</a>
+
+<a href="https://www.typescriptlang.org/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
+</a>
+
+<a href="https://react.dev/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
+</a>
+
+<a href="https://reactnative.dev/">
+<img src="https://reactnative.dev/img/header_logo.svg" alt="React Native" width="40" height="40"/>
+</a>
+
+<a href="https://nextjs.org/">
+<img src="https://cdn.worldvectorlogo.com/logos/next-js.svg" alt="Next.js" width="40" height="40"/>
+</a>
+
+<a href="https://tailwindcss.com/">
+<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
+</a>
+
+<a href="https://www.w3.org/html/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
+</a>
+
+<a href="https://www.w3.org/Style/CSS/">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
+</a>
+
 </p>
-```
--   JavaScript
--   HTML5
--   CSS3
--   React
--   React Native
--   Next.js
--   Vite
--   Tailwind CSS
--   Expo
 
-------------------------------------------------------------------------
+---
 
 ## 🚀 Featured QA Projects
 
-### 🔹 Playwright ToDo App Automation
+### 🎭 Playwright Automation — ToDo App
 
 Automated testing project using **Playwright + JavaScript**.
 
-**Includes:** - Functional test automation - Test organization - Test
-tagging - Screenshots - Video recording - Trace collection - Failure
-analysis - HTML test reporting
+**Highlights:**
 
-🔗 [View
-Repository](https://github.com/YOUR_USERNAME/YOUR_PLAYWRIGHT_REPOSITORY)
+* Functional UI automation
+* Test cases & test organization
+* Smoke test tagging
+* Screenshots
+* Video recording
+* Trace collection
+* Failure investigation
+* HTML test reports
 
-### 🔹 Selenium WebDriver Automation
+🔗 **Repository:**
+`https://github.com/bdhrubo15/YOUR_PLAYWRIGHT_REPOSITORY`
 
-Browser automation practice using **Selenium WebDriver + JavaScript**.
+---
 
-**Practiced:** - Browser automation - Locators - User interactions -
-Assertions - Test execution
+### 🌐 Selenium WebDriver Automation
 
-🔗 [View
-Repository](https://github.com/YOUR_USERNAME/YOUR_SELENIUM_REPOSITORY)
+Browser automation project using **Selenium WebDriver + JavaScript**.
 
-------------------------------------------------------------------------
+**Practiced:**
+
+* Browser automation
+* Element locators
+* User interactions
+* Assertions
+* Test execution
+* WebDriver configuration
+
+🔗 **Repository:**
+`https://github.com/bdhrubo15/YOUR_SELENIUM_REPOSITORY`
+
+---
 
 ## 🎨 Selected UI/UX Projects
 
 ### 🏥 Healthcare & Pharmacy Platform
 
-A user-centered healthcare solution focused on online consultation,
-pharmacy workflows and responsive management interfaces.
+Designed a user-centered healthcare solution covering online consultation, pharmacy workflows and management interfaces.
 
 ### 📊 HR Management System
 
-A web-based HR management system designed for a UK client.
+Web-based HR management solution designed for a UK client.
 
 ### 📱 Task Management Application
 
-A mobile productivity application focused on task planning and
-organization.
+Mobile productivity application focused on task planning and organization.
 
 ### 🛒 B2B Marketplace
 
-A business-focused marketplace experience with product and management
-workflows.
+Business-focused marketplace experience with product, sales and management workflows.
 
-------------------------------------------------------------------------
+---
 
 ## 🔬 Academic Project
 
-### 🧴 SkinSense --- Melasma Detection & Advisory System
+### 🧴 SkinSense — Melasma Detection & Advisory System
 
-A mobile healthcare application developed as my final-year project.
+My final-year project combining **Machine Learning, Image Processing, HCI and Mobile Application Development**.
 
-**Technologies & Concepts** - React Native - Expo - Machine Learning -
-Image Processing - Human-Computer Interaction - MobileNetV2 - ResNet50 -
-DenseNet121 - Swin Transformer
+**Technologies & Concepts:**
 
-The application analyzes skin images and provides an initial advisory
-experience along with relevant doctor information.
+* React Native
+* Expo
+* Machine Learning
+* Image Processing
+* Human-Computer Interaction
+* MobileNetV2
+* ResNet50
+* DenseNet121
+* Swin Transformer
 
-------------------------------------------------------------------------
+---
 
 ## 📚 Currently Learning
 
--   Advanced Playwright
--   Selenium Automation
--   API Testing
--   CI/CD
--   Test Automation Frameworks
--   Advanced QA Practices
+<p align="center">
 
-------------------------------------------------------------------------
+🧪 Advanced Playwright   •  
+🌐 Selenium   •  
+🔌 API Testing   •  
+⚙️ CI/CD   •  
+🤖 Test Automation
 
-## 🎯 2026 Goals
+</p>
 
--   [ ] Start my career as a Software QA Engineer
--   [ ] Build real-world QA automation projects
--   [ ] Strengthen Playwright expertise
--   [ ] Improve Selenium automation
--   [ ] Learn API testing deeply
--   [ ] Implement CI/CD for automated testing
--   [ ] Contribute to open-source projects
--   [ ] Build a strong QA portfolio
-
-------------------------------------------------------------------------
+---
 
 ## 📊 GitHub Stats
 
-::: {align="center"}
-`<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" height="165">`{=html}
+<p align="center">
 
-`<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" height="165">`{=html}
-:::
+<img src="https://github-readme-stats.vercel.app/api?username=bdhrubo15&show_icons=true&hide_border=true&theme=tokyonight" height="170"/>
 
-------------------------------------------------------------------------
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bdhrubo15&layout=compact&hide_border=true&theme=tokyonight" height="170"/>
+
+</p>
+
+---
+
+## 📈 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=bdhrubo15&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</p>
+
+---
 
 ## 🤝 Let's Connect
 
-::: {align="center"}
-`<a href="https://github.com/YOUR_USERNAME">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">`{=html}
-`</a>`{=html}
+<p align="center">
 
-`<a href="https://linkedin.com/in/YOUR_LINKEDIN">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">`{=html}
-`</a>`{=html}
+<a href="https://github.com/bdhrubo15" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-`<a href="YOUR_PORTFOLIO_URL">`{=html}
-`<img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white">`{=html}
-`</a>`{=html}
-:::
+<a href="https://linkedin.com/in/badruddoza-dhrubo15" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-------------------------------------------------------------------------
+<a href="https://www.behance.net/bdhrubo15" target="_blank">
+<img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/>
+</a>
 
-::: {align="center"}
-### Quality in every step. • User in every decision. • Better experience, always.
+<a href="mailto:bdhrubo15@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-⭐ Thanks for visiting my profile!
-:::
+</p>
+
+<p align="center">
+💬 Open to QA opportunities, collaborations and interesting projects.
+</p>
+
+---
+
+<div align="center">
+
+### 🧪 Quality in every step. 🎨 User in every decision. 🚀 Better experience, always.
+
+</div>
